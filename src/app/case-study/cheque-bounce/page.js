@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Cheque Bounce Case Studies | Arvind Law Associates',
+  description:
+    'Explore cheque bounce case studies from Arvind Law Associates, covering legal issues, proceedings and outcomes in dishonour matters. Read our insights.',
+};
+
 export default function chequebouncePage() {
   return (
     <main className="pt-20 md:pt-28">

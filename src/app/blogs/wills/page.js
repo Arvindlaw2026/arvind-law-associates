@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Wills and Succession in India: Legal Guide',
+  description:
+    'Understand wills and succession in India, including drafting, inheritance, probate and key legal considerations. Learn how to protect your wishes.',
+};
+
 export default function BlogWillsPage() {
   return (
     <main className="pt-20 md:pt-28">
@@ -22,7 +28,7 @@ export default function BlogWillsPage() {
                 <div className="mb-12">
                   <div className="rounded-xl overflow-hidden mb-8 shadow-sm border border-outline-variant/20">
                     <img 
-                      src="/assets/img/blogs/Wills and Succession in India.png" 
+                      src="/assets/img/blogs/Wills and Succession in India.webp" 
                       alt="Wills, Probate and Estate Planning in India" 
                       className="w-full h-auto object-cover" 
                     />

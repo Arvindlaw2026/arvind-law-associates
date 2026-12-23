@@ -4,16 +4,19 @@ import "./globals.css";
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ClientWidgets from './components/ClientWidgets';
+import AsyncStylesheet from './components/AsyncStylesheet';
 
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
 });
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-playfair",
+  display: "swap",
 });
 
 export const metadata = {
@@ -58,7 +61,7 @@ export default function RootLayout({ children }) {
         <link rel="preload" as="image" href="/assets/img/hero-bg.webp" type="image/webp" media="(min-width: 768px)" fetchPriority="high" />
         <link rel="preload" as="image" href="/assets/img/hero-image-mobile.webp" type="image/webp" media="(max-width: 768px)" fetchPriority="high" />
         <link rel="preload" as="image" href="/assets/img/hero-image.webp" type="image/webp" media="(min-width: 769px)" fetchPriority="high" />
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+        <AsyncStylesheet href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" />
       </head>
       {/* Google Analytics */}
       <Script

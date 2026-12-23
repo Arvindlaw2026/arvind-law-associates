@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Cheque Bounce Lawyer in Bangalore | Arvind Law Associates',
+  description:
+    'Need a cheque bounce lawyer in Bangalore? Get guidance on dishonour notices, complaints, defence and court proceedings. Contact Arvind Law Associates today.',
+};
+
 export default function ChequeBouncePage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">

@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Domestic Violence Act 2005: Rights & Legal Remedies',
+  description:
+    'Learn about domestic violence law in India, protection orders, legal remedies and support options for affected individuals. Understand your rights.',
+};
+
 export default function BlogDVPage() {
   return (
     <main className="pt-20 md:pt-28">
@@ -15,7 +21,7 @@ export default function BlogDVPage() {
                 
                 <div className="mb-12">
                   <div className="rounded-xl overflow-hidden mb-8">
-                    <img src="/assets/img/blogs/Defend, Seek Justice, Find Safety.png" alt="Blog feature" className="w-full h-auto object-cover" />
+                    <img src="/assets/img/blogs/Defend, Seek Justice, Find Safety.webp" alt="Blog feature" className="w-full h-auto object-cover" />
                   </div>
                   
                   <div className="flex flex-wrap items-center gap-6 py-6 border-b border-outline-variant/20 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">

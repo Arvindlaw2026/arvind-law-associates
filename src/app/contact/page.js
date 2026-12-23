@@ -2,6 +2,36 @@ import Link from "next/link";
 import Breadcrumb from "../components/Breadcrumb";
 import ContactForm from "../components/ContactForm";
 
+const LAWYER_META = {
+  "gagan-shanmuga": {
+    title: "Contact Gagan Shanmuga | Arvind Law Associates",
+    description:
+      "Contact Gagan Shanmuga at Arvind Law Associates for legal enquiries and consultations. Share your matter details to discuss the next steps.",
+  },
+  "sudheer-kn": {
+    title: "Contact Sudheer KN | Arvind Law Associates",
+    description:
+      "Contact Sudheer KN at Arvind Law Associates for legal enquiries and consultations. Share your matter details to discuss the next steps.",
+  },
+  "sandesh-arvind": {
+    title: "Contact Sandesh Arvind | Arvind Law Associates",
+    description:
+      "Contact Sandesh Arvind at Arvind Law Associates for legal enquiries and consultations. Share your matter details to discuss the next steps.",
+  },
+};
+
+export async function generateMetadata({ searchParams }) {
+  const params = await searchParams;
+  const lawyer = params?.lawyer;
+  return (
+    LAWYER_META[lawyer] || {
+      title: "Contact a Lawyer in Jayanagar, Bangalore | Arvind Law Associates",
+      description:
+        "Contact Arvind Law Associates in Bangalore for legal enquiries and consultations across family, property, criminal and business law. Reach our team today.",
+    }
+  );
+}
+
 export default function ContactPage() {
   return (
     <main className="pt-20 md:pt-28">

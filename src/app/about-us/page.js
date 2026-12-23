@@ -2,6 +2,12 @@ import Breadcrumb from '../components/Breadcrumb';
 import TeamSection from '../components/TeamSection';
 import QuickContactForm from '../components/QuickContactForm';
 
+export const metadata = {
+  title: 'Law Firm in Jayanagar, Bangalore | Arvind Law Associates',
+  description:
+    'Meet Arvind Law Associates, a Bangalore law firm offering legal guidance in civil, criminal, family, property and business matters. Explore our services.',
+};
+
 export default function aboutUsPage() {
   return (
     <main className="pt-20 md:pt-28" >

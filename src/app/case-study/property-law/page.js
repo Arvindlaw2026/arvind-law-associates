@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Property Law Case Studies | Arvind Law Associates',
+  description:
+    'Explore property law case studies from Arvind Law Associates, covering property disputes, ownership and documentation matters. Read our insights.',
+};
+
 export default function propertyCaseStudyPage() {
   return (
     <main className="pt-20 md:pt-28">

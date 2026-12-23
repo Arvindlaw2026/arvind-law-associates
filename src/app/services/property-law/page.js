@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Property Registration Lawyer in Bangalore | Arvind Law Associates',
+  description:
+    'Need a property registration lawyer in Bangalore? Get help with property documents, title checks, registration and disputes. Speak with our legal team.',
+};
+
 export default function PropertyLawPage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">

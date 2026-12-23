@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Criminal Lawyer in Bangalore | Arvind Law Associates',
+  description:
+    'Need a criminal lawyer in Bangalore? Get legal guidance and representation for criminal matters, court proceedings and related concerns. Contact our team.',
+};
+
 export default function CriminalLawPage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">

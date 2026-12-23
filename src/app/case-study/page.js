@@ -1,5 +1,11 @@
 import Breadcrumb from '../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Legal Case Studies in Bangalore | Arvind Law Associates',
+  description:
+    'Explore Arvind Law Associates case studies covering cheque bounce, family, commercial, property and corporate law matters. Learn about our legal work.',
+};
+
 export default function caseStudyPage() {
   const caseStudies = [
     { 

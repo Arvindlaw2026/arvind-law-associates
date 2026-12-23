@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Commercial Law Case Studies | Arvind Law Associates',
+  description:
+    'Explore commercial law case studies from Arvind Law Associates, covering business disputes, contracts and commercial legal matters. Read our insights.',
+};
+
 export default function commercialCaseStudyPage() {
   return (
     <main className="pt-20 md:pt-28">

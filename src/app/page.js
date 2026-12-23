@@ -284,6 +284,24 @@ export default function HomePage() {
               Read More <span className="material-symbols-outlined text-[16px]"  data-icon="arrow_right_alt">arrow_right_alt</span>
             </Link>
           </div>
+          {/* Article 6 */}
+          <div className="bg-surface flex flex-col" >
+            <img className="w-full h-48 object-cover mb-6 rounded-lg" alt="How to Choose the Right Divorce Advocate in Bangalore" src="/assets/img/blogs/divorce-advocate-in-bangalore.webp" width="400" height="192" loading="lazy" />
+            <h4 className="font-headline-sm text-lg text-primary mb-3 leading-snug" >How to Choose the Right Divorce Advocate in Bangalore for Your Case?</h4>
+            <p className="text-xs text-on-surface-variant mb-4" >December 23, 2026</p>
+            <Link className="font-label-caps text-label-caps text-tertiary-dark uppercase flex items-center gap-2 hover:text-primary transition-colors mt-auto font-semibold"  href="/blogs/divorce-advocate-in-bangalore">
+              Read More <span className="material-symbols-outlined text-[16px]"  data-icon="arrow_right_alt">arrow_right_alt</span>
+            </Link>
+          </div>
+          {/* Article 7 */}
+          <div className="bg-surface flex flex-col" >
+            <img className="w-full h-48 object-cover mb-6 rounded-lg" alt="Property Registration in Bangalore" src="/assets/img/blogs/property-registration-in-bangalore.webp" width="400" height="192" loading="lazy" />
+            <h4 className="font-headline-sm text-lg text-primary mb-3 leading-snug" >Property Registration in Bangalore: Documents and Legal Process</h4>
+            <p className="text-xs text-on-surface-variant mb-4" >December 23, 2026</p>
+            <Link className="font-label-caps text-label-caps text-tertiary-dark uppercase flex items-center gap-2 hover:text-primary transition-colors mt-auto font-semibold"  href="/blogs/property-registration-lawyer-in-bangalore">
+              Read More <span className="material-symbols-outlined text-[16px]"  data-icon="arrow_right_alt">arrow_right_alt</span>
+            </Link>
+          </div>
         </div>
 
       </div>

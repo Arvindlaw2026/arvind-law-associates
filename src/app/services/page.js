@@ -1,5 +1,11 @@
 import Link from 'next/link';
 
+export const metadata = {
+  title: 'Legal Services in Bangalore | Arvind Law Associates',
+  description:
+    'Explore legal services in Bangalore from Arvind Law Associates, including family, criminal, property, corporate, commercial and cheque bounce law.',
+};
+
 export default function ServicesPage() {
   return (
     <div className="bg-background text-on-background font-body-md antialiased pt-20 md:pt-28" >

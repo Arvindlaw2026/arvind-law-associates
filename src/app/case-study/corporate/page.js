@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Corporate Law Case Studies | Arvind Law Associates',
+  description:
+    'Explore corporate law case studies from Arvind Law Associates, covering company matters, compliance and corporate disputes. Read our insights.',
+};
+
 export default function corporatePage() {
   return (
     <main className="pt-20 md:pt-28">

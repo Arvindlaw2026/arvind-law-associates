@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Family Lawyer in Jayanagar, Bangalore | Arvind Law Associates',
+  description:
+    'Need a family lawyer in Jayanagar? Get assistance with divorce, family disputes, maintenance and related legal matters. Discuss your options with our team.',
+};
+
 export default function FamilyLawPage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">

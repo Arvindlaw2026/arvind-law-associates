@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Divorce Process in India: Custody, Maintenance & Rights',
+  description:
+    'Understand divorce in India, including mutual consent divorce, legal procedures, documents, maintenance and related rights. Read our legal guide.',
+};
+
 export default function BlogDivorcePage() {
   return (
     <main className="pt-20 md:pt-28">
@@ -15,7 +21,7 @@ export default function BlogDivorcePage() {
                 
                 <div className="mb-12">
                   <div className="rounded-xl overflow-hidden mb-8">
-                    <img src="/assets/img/blogs/Broken Bonds_ India’s Divorce Journey.png" alt="Blog feature" className="w-full h-auto object-cover" />
+                    <img src="/assets/img/blogs/Broken Bonds_ India’s Divorce Journey.webp" alt="Blog feature" className="w-full h-auto object-cover" />
                   </div>
                   
                   <div className="flex flex-wrap items-center gap-6 py-6 border-b border-outline-variant/20 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">

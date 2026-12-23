@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Cyber Crime in India: Laws, Scams & Legal Remedies',
+  description:
+    'Need a cyber lawyer in Bangalore? Learn about cybercrime complaints, online fraud, legal remedies and reporting options with our legal guide.',
+};
+
 export default function blogDetailsPage() {
   return (
     <main className="pt-20 md:pt-28">
@@ -18,7 +24,7 @@ export default function blogDetailsPage() {
                 {/* Blog Header Image & Meta */}
                 <div className="mb-12">
                   <div className="rounded-xl overflow-hidden mb-8">
-                    <img src="/assets/img/blogs/Digital Scam Alert_ UPI and Fake Arrest Threats.png" alt="Blog feature" className="w-full h-auto object-cover" />
+                    <img src="/assets/img/blogs/Digital Scam Alert_ UPI and Fake Arrest Threats.webp" alt="Blog feature" className="w-full h-auto object-cover" />
                   </div>
                   
                   <div className="flex flex-wrap items-center gap-6 py-6 border-b border-outline-variant/20 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">

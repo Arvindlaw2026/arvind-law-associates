@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Family Law Case Studies | Arvind Law Associates',
+  description:
+    'Explore family law case studies from Arvind Law Associates, covering divorce, family disputes and related legal matters. Read our legal insights.',
+};
+
 export default function familylawPage() {
   return (
     <main className="pt-20 md:pt-28">

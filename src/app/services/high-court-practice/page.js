@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'High Court Lawyer in Bangalore | Arvind Law Associates',
+  description:
+    'Need a High Court lawyer in Bangalore? Get legal representation, case guidance and support for High Court matters. Contact Arvind Law Associates today.',
+};
+
 export default function HighCourtPracticePage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">

@@ -1,5 +1,11 @@
 import Breadcrumb from '../../components/Breadcrumb';
 
+export const metadata = {
+  title: 'Commercial Lawyer in Bangalore | Arvind Law Associates',
+  description:
+    'Need a commercial lawyer in Bangalore? Get support for business agreements, commercial disputes and contracts. Contact our legal team today.',
+};
+
 export default function CorporateLawPage() {
   return (
     <main className="pt-20 md:pt-28 bg-background text-on-background font-body-md antialiased">
